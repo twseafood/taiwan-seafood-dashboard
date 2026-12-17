@@ -1746,6 +1746,12 @@
     "sustainability": "red"
   },
   {
+    "code": 3201,
+    "name": "石斑魚(凍)",
+    "farmed": false,
+    "sustainability": null
+  },
+  {
     "code": 3203,
     "name": "紅條(凍)",
     "farmed": false,
@@ -2466,6 +2472,12 @@
     "sustainability": null
   },
   {
+    "code": 6161,
+    "name": "馬加舅翅【凍】",
+    "farmed": null,
+    "sustainability": null
+  },
+  {
     "code": 6168,
     "name": "紅肉阿髻鮫【凍】",
     "farmed": null,
@@ -2474,6 +2486,18 @@
   {
     "code": 6169,
     "name": "紅肉阿髻鮫翅【凍】",
+    "farmed": null,
+    "sustainability": null
+  },
+  {
+    "code": 6172,
+    "name": "阿髻鮫【凍】",
+    "farmed": null,
+    "sustainability": null
+  },
+  {
+    "code": 6173,
+    "name": "阿髻鮫翅【凍】",
     "farmed": null,
     "sustainability": null
   },
