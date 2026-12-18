@@ -2256,6 +2256,12 @@
     "sustainability": "green"
   },
   {
+    "code": 5052,
+    "name": "九孔(養)",
+    "farmed": true,
+    "sustainability": "green"
+  },
+  {
     "code": 5053,
     "name": "鮑魚",
     "farmed": true,
@@ -2296,6 +2302,12 @@
     "name": "鳳螺(海)",
     "farmed": false,
     "sustainability": "green"
+  },
+  {
+    "code": 5121,
+    "name": "花螺(海)",
+    "farmed": false,
+    "sustainability": null
   },
   {
     "code": 5888,

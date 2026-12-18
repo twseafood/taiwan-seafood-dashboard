@@ -7,33 +7,33 @@
   },
   {
     "name": "台中",
-    "count": 10222,
+    "count": 10326,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-19"
   },
   {
     "name": "新竹",
-    "count": 9932,
+    "count": 10041,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-19"
   },
   {
     "name": "台北",
-    "count": 9088,
+    "count": 9188,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-16"
+    "lastDate": "2026-12-18"
   },
   {
     "name": "桃園",
-    "count": 9037,
+    "count": 9149,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-19"
   },
   {
     "name": "彰化",
-    "count": 8885,
+    "count": 8960,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-19"
   },
   {
     "name": "嘉義",
@@ -43,21 +43,21 @@
   },
   {
     "name": "斗南",
-    "count": 5488,
+    "count": 5540,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-19"
   },
   {
     "name": "苗栗",
-    "count": 4271,
+    "count": 4322,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-16"
+    "lastDate": "2026-12-18"
   },
   {
     "name": "台南",
-    "count": 4259,
+    "count": 4309,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-19"
   },
   {
     "name": "梓官",
@@ -67,39 +67,39 @@
   },
   {
     "name": "岡山",
-    "count": 2411,
+    "count": 2458,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-17"
+    "lastDate": "2026-12-19"
   },
   {
     "name": "新營",
-    "count": 1910,
+    "count": 1923,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-19"
   },
   {
     "name": "佳里",
-    "count": 1708,
+    "count": 1723,
+    "firstDate": "2026-06-09",
+    "lastDate": "2026-12-19"
+  },
+  {
+    "name": "澎湖",
+    "count": 1523,
     "firstDate": "2026-06-09",
     "lastDate": "2026-12-18"
   },
   {
-    "name": "澎湖",
-    "count": 1506,
-    "firstDate": "2026-06-09",
-    "lastDate": "2026-12-17"
-  },
-  {
     "name": "高雄",
-    "count": 1419,
+    "count": 1449,
     "firstDate": "2026-06-10",
-    "lastDate": "2026-12-17"
+    "lastDate": "2026-12-18"
   },
   {
     "name": "三重",
-    "count": 1379,
+    "count": 1388,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-16"
+    "lastDate": "2026-12-18"
   },
   {
     "name": "新港",
