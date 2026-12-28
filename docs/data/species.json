@@ -1770,6 +1770,12 @@
     "sustainability": null
   },
   {
+    "code": 3251,
+    "name": "皮刀(凍)",
+    "farmed": false,
+    "sustainability": "green"
+  },
+  {
     "code": 3252,
     "name": "黑皮刀(凍)",
     "farmed": false,
@@ -2128,6 +2134,12 @@
     "name": "蝦猴海",
     "farmed": false,
     "sustainability": null
+  },
+  {
+    "code": 4161,
+    "name": "櫻花蝦",
+    "farmed": null,
+    "sustainability": "green"
   },
   {
     "code": 4401,
