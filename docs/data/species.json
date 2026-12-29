@@ -1482,6 +1482,12 @@
     "sustainability": null
   },
   {
+    "code": 3102,
+    "name": "青鱗(凍)",
+    "farmed": false,
+    "sustainability": null
+  },
+  {
     "code": 3103,
     "name": "鱙仔(凍)",
     "farmed": false,
