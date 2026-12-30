@@ -1,9 +1,9 @@
 [
   {
     "name": "埔心",
-    "count": 11723,
+    "count": 11830,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   {
     "name": "台中",
@@ -13,7 +13,7 @@
   },
   {
     "name": "新竹",
-    "count": 10842,
+    "count": 10843,
     "firstDate": "2026-06-09",
     "lastDate": "2026-12-30"
   },
@@ -25,9 +25,9 @@
   },
   {
     "name": "台北",
-    "count": 9765,
+    "count": 9863,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   {
     "name": "彰化",
@@ -49,27 +49,27 @@
   },
   {
     "name": "苗栗",
-    "count": 4564,
+    "count": 4619,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   {
     "name": "台南",
-    "count": 4559,
+    "count": 4578,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   {
     "name": "梓官",
-    "count": 4072,
+    "count": 4132,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   {
     "name": "岡山",
-    "count": 2562,
+    "count": 2583,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   {
     "name": "新營",
@@ -85,21 +85,21 @@
   },
   {
     "name": "澎湖",
-    "count": 1569,
+    "count": 1579,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   {
     "name": "高雄",
-    "count": 1455,
+    "count": 1456,
     "firstDate": "2026-06-10",
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   {
     "name": "三重",
-    "count": 1446,
+    "count": 1451,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   {
     "name": "新港",
@@ -121,9 +121,9 @@
   },
   {
     "name": "花蓮",
-    "count": 200,
+    "count": 203,
     "firstDate": "2026-06-09",
-    "lastDate": "2026-12-23"
+    "lastDate": "2026-12-30"
   },
   {
     "name": "東港",

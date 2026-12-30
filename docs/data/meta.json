@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T23:31:07+00:00",
+  "generatedAt": "2026-12-30T23:49:05+00:00",
   "sourceFiles": [
     "data/raw/aquatic_20260609_20260706.json",
     "data/raw/aquatic_20260630_20260706.json",
     "data/raw/aquatic_worker_live.json",
     "/tmp/incoming/latest.json"
   ],
-  "recordCount": 102877,
+  "recordCount": 103257,
   "dateRange": {
     "start": "2026-06-09",
     "end": "2026-12-30"
