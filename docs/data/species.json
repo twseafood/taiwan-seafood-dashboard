@@ -1,5 +1,11 @@
 [
   {
+    "code": -1,
+    "name": "休市",
+    "farmed": null,
+    "sustainability": null
+  },
+  {
     "code": 1011,
     "name": "吳郭魚",
     "farmed": true,
@@ -2504,6 +2510,12 @@
   {
     "code": 6161,
     "name": "馬加舅翅【凍】",
+    "farmed": null,
+    "sustainability": null
+  },
+  {
+    "code": 6165,
+    "name": "其他鯖鯊【凍】",
     "farmed": null,
     "sustainability": null
   },
